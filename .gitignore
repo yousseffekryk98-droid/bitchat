@@ -81,3 +81,5 @@ build.log
 # Local configs
 Local.xcconfig
 *.profraw
+config.bat
+node_modules
